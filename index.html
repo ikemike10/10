@@ -1,9 +1,21 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title></title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- 1. 禁止 LINE 與搜尋引擎抓取網頁內文當作概要 -->
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+  <meta name="googlebot" content="noindex, nofollow, nosnippet">
+  
+  <!-- 2. 強制清空 Open Graph 預覽資訊 -->
+  <meta property="og:title" content=" ">
+  <meta property="og:description" content=" ">
+  <meta property="og:image" content="">
+  
+  <!-- 3. 網頁分頁標題（未點開前不會劇透） -->
+  <title>...</title>
+</head>
 <style>
   :root {
     --pink: #ff5e9c;
